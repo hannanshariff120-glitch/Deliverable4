@@ -1,4 +1,233 @@
-cd Deliverable-4
-.\venv\Scripts\Activate.ps1
-pip install pytest
-pytest
+Absolutely. Here's the condensed version of the saga. 😄
+
+Deliverable 4 Summary
+Repository & Setup
+Created GitHub repository: Deliverable_4
+Added collaborator
+Cloned repository locally
+Created and activated a virtual environment
+Created Jupyter notebook (deliverable4.ipynb)
+Task 1: Temperature Class
+
+You implemented:
+
+class Temperature
+
+
+with:
+
+Constructor validation
+Case-insensitive units (C, F, K)
+Absolute zero validation
+Read-only properties:
+value
+unit
+Conversion methods:
+to_celsius()
+to_fahrenheit()
+to_kelvin()
+convert_to()
+__str__()
+__repr__()
+Comparison operators
+Equality tolerance
+
+Files:
+
+temperature.py
+test_temperature.py
+
+
+Temperature tests:
+
+7 passed
+
+Task 2: Fraction Class
+
+You implemented:
+
+class Fraction
+
+
+with:
+
+Numerator validation
+Denominator validation
+value property
+Comparisons:
+==
+<
+>
+<=
+>=
+__str__()
+__repr__()
+__add__()
+__sub__()
+
+Files:
+
+fraction.py
+test_fraction.py
+
+
+Fraction tests:
+
+7 passed
+
+Final Test Results
+
+Ran:
+
+python -m pytest -v
+
+
+Result:
+
+14 passed
+
+
+which means:
+
+7 Temperature tests
++
+7 Fraction tests
+=
+14 passed
+
+Notebook Structure
+
+Your notebook should roughly be:
+
+# DELIVERABLE 4
+
+GitHub:
+...
+
+Video:
+...
+
+#### Task 1: Temperature Class
+
+
+Explanation
+
+Code cell with Temperature class
+
+#### Task 1: Testing the Temperature Class
+
+
+Explanation
+
+Code cell with test_temperature.py
+
+#### Task 2: Fraction Class
+
+
+Explanation
+
+Code cell with Fraction class
+
+#### Task 2: Testing the Fraction Class
+
+
+Explanation
+
+Code cell with test_fraction.py
+
+#### Discussion of GenAI Use
+
+#### Git Log
+
+
+(if required by the assignment)
+
+Git/GitHub Situation
+
+We discovered that:
+
+Assignments/
+└── Deliverable_4
+
+
+was living inside a larger repository.
+
+We accidentally:
+
+changed remotes
+created a development branch
+discovered unrelated repository history
+
+Eventually we found:
+
+✅ Your Deliverable_4 files exist
+
+✅ They are on GitHub
+
+✅ They are currently visible on the development branch
+
+The current remaining repository task is:
+
+Goal
+
+Get:
+
+Deliverable_4/
+├── deliverable4.ipynb
+├── temperature.py
+├── fraction.py
+├── test_temperature.py
+└── test_fraction.py
+
+
+onto the main branch.
+
+Remaining Things To Check
+
+Before submission:
+
+Docstrings
+
+Add docstrings to:
+
+class Temperature:
+
+class Fraction:
+
+
+and the major methods.
+
+Example:
+
+def to_kelvin(self):
+    """Convert the temperature to Kelvin."""
+
+GenAI Discussion
+
+Something like:
+
+Microsoft Copilot was used for debugging,
+understanding Git commands, testing strategies,
+and reviewing object-oriented programming concepts.
+
+All code was reviewed and tested before submission.
+
+Current Status
+Temperature Class      ✅
+Temperature Tests      ✅
+
+Fraction Class         ✅
+Fraction Tests         ✅
+
+14/14 Tests Passing    ✅
+
+Notebook Started       ✅
+
+Repository Exists      ✅
+
+Need Final Main-Branch Organization  🔄
+
+
+In short:
+
+The assignment is effectively completed. The only thing left is organizing the files in the GitHub repository and doing the final submission polishing. 🎉
